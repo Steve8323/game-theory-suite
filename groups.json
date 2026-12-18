@@ -1,0 +1,10 @@
+{
+ "building-nim":["Building Nim","Computer-assisted proof of the odd-stack winning threshold, two symbolic checkers and a direct game solver.",["nim"]],
+ "game-of-cycles-and-kayles":["Games on trees and paths","A parity limit for the Game of Cycles on unlabelled trees and a periodicity theorem for Node-Kayles on graphs with a growing path.",["cycles","kayles"]],
+ "swedish-dots-and-boxes":["Swedish misère Dots-and-Boxes","Proofs of the period-ten margin and an optimal line of short cuts for the closed one-row game.",["boxes"]],
+ "avoidance-games":["Avoidance games","A six-dot first-player win, two families of design games, and uniform avoidance on odd cycles.",["sim","designs","avoid"]],
+ "wythoff-games":["Wythoff and subtraction games","Endpoint strategies, fixed-heap gap certificates, conditional return bounds, complementary subtraction and geometric exceptions.",["end","wythoff","wythoff-deadlines","beatty","orbits"]],
+ "hex-strategies":["Hex strategies","Path length versus speed, sharp strip thresholds and a playable 6×6 strategy with a matching lower bound.",["hex-speed","hex-strips","hex"]],
+ "baccara-banque":["Six-deck baccara banque","Exact three-player Nash and team certificates with card removal and observable first-player signals.",["banque"]],
+ "three-row-chomp":["Three-row Chomp","A linear search cutoff for termination and bounds on the periods of surviving rows.",["chomp"]]
+}
