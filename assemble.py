@@ -47,7 +47,7 @@ authors:
   - given-names: Steven
     family-names: Hou
 date-released: 2026-12-18
-version: "1.1"
+version: "1.2"
 repository-code: "{repo}{name}"
 url: "{base}"
 license:
@@ -69,7 +69,7 @@ From the repository root, run the following in a POSIX shell.
 '''
 common="""## Status
 
-These are AI-assisted research preprints with internal checks. Each paper identifies earlier work and states the scope of its contribution. Neither publication priority nor external peer review is claimed.
+These research preprints have been checked internally. Each paper identifies earlier work and states the scope of its contribution. Neither publication priority nor external peer review is claimed.
 
 ## Reproduction
 
@@ -112,7 +112,7 @@ Run the following from this directory. See the paper for dependencies, optional 
 {x["check"].replace(" && "," &&" + chr(10))}
 ```
 
-AI-assisted research preprint. Internal verification only. See the repository license for reuse.''')
+Research preprint. Internal verification only. See the repository license for reuse.''')
     with ZipFile(assets/(k+'.zip'),'w') as z:
         add(z,k+'/LICENSE',P('LICENSE'))
         for f in tracked(d):add(z,k+'/'+str(f.relative_to(d)),f)
@@ -141,7 +141,7 @@ Steven Hou · December 18, 2026
 
 [Read the collection]({base}) · [Collected PDF](collected-papers.pdf) · [Download all sources]({downloads}/game-theory-suite.zip) · [Methods and limits](method.md)
 
-**{len(papers)} papers in {len(groups)} topic repositories · v1.1** Start with Building Nim. On an odd number L ≥ 5 of empty stacks, the first player wins exactly when the token supply T is even and T ≥ L + 5. For a hands-on example, try to defeat the [6×6 Hex pairing strategy]({downloads}/hex/source/play.html) or [explore the six-dot game]({downloads}/sim/source/patterns/explore.html). The unrestricted Wythoff conjecture and efficient winning play on all square Hex boards remain open here.
+**{len(papers)} papers in {len(groups)} topic repositories · v1.2** Start with Building Nim. On an odd number L ≥ 5 of empty stacks, the first player wins exactly when the token supply T is even and T ≥ L + 5. For a hands-on example, try to defeat the [6×6 Hex pairing strategy]({downloads}/hex/source/play.html) or [explore the six-dot game]({downloads}/sim/source/patterns/explore.html). The unrestricted Wythoff conjecture and efficient winning play on all square Hex boards remain open here.
 
 ## Papers in reading order
 
@@ -153,7 +153,7 @@ Steven Hou · December 18, 2026
 
 ## Recreate this edition
 
-The ZIP includes all eight topic directories alongside this index. If you cloned just the index, clone the eight repositories listed in [groups.json](groups.json) beside it. Use each project's version 1.1 or match its source files against [the source manifest](SOURCES.sha256). Run the following from the index in a fresh checkout with Python 3.12, Pandoc 3, Node 24, Chrome and pypdf 7.4.1 installed. Set CHROME_PATH to your browser executable outside macOS. Printing uses local fonts, so PDF bytes can vary by system.
+The ZIP includes all eight topic directories alongside this index. If you cloned just the index, clone the eight repositories listed in [groups.json](groups.json) beside it. Use each project's version 1.2 or match its source files against [the source manifest](SOURCES.sha256). Run the following from the index in a fresh checkout with Python 3.12, Pandoc 3, Node 24, Chrome and pypdf 7.4.1 installed. Set CHROME_PATH to your browser executable outside macOS. Printing uses local fonts, so PDF bytes can vary by system.
 
 ```sh
 python3 collect.py

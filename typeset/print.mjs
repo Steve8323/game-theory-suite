@@ -32,9 +32,9 @@ for(const [i,p] of papers.entries()){
  math{font-size:1.02em}
  </style>
  <header><div class="meta"><span>Game Theory Suite &nbsp; / &nbsp; ${no}</span><span>${evidence}</span></div>
- <h1>${title}</h1><small>Steven Hou &nbsp; · &nbsp; December 18, 2026 &nbsp; · &nbsp; Research preprint v1.1</small></header>
+ <h1>${title}</h1><small>Steven Hou &nbsp; · &nbsp; December 18, 2026 &nbsp; · &nbsp; Research preprint v1.2</small></header>
  ${body}
- <footer><a href="${base}/${slug}">Web edition</a> &nbsp; · &nbsp; <a href="${assets}/${slug}.zip">Code and data</a> &nbsp; · &nbsp; <a href="https://github.com/Steve8323/${p.repo}/tree/main/${slug}">GitHub</a> &nbsp; · &nbsp; <a href="${base}#methods">Research process</a> &nbsp; · &nbsp; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><br>Developed with AI assistance. Internal verification only. Publication priority has not been established.</footer></html>`);
+ <footer><a href="${base}/${slug}">Web edition</a> &nbsp; · &nbsp; <a href="${assets}/${slug}.zip">Code and data</a> &nbsp; · &nbsp; <a href="https://github.com/Steve8323/${p.repo}/tree/main/${slug}">GitHub</a> &nbsp; · &nbsp; <a href="${base}#methods">Research process</a> &nbsp; · &nbsp; <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><br>Internal verification only. Publication priority has not been established.</footer></html>`);
  const overflow=await page.evaluate(()=>[...document.querySelectorAll("body *")].filter(e=>e.clientWidth>0&&e.scrollWidth>e.clientWidth+2).map(e=>e.tagName));
  if(overflow.length)throw new Error(slug+" print overflow "+overflow);
  const buffer=await page.pdf({path:pdf,format:'A4',displayHeaderFooter:true,headerTemplate:'<span></span>',footerTemplate:`<div style="margin:0 21mm;width:100%;display:flex;justify-content:space-between;font:10px Arial;color:#79645d"><span>STEVEN HOU &nbsp; / &nbsp; ${game.toUpperCase()}</span><span class="pageNumber"></span></div>`,margin:{top:'19mm',bottom:'21mm',left:'21mm',right:'21mm'},printBackground:true,tagged:true,outline:true});

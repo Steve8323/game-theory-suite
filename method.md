@@ -1,6 +1,6 @@
 # How the results were made and checked
 
-These are research preprints by Steven Hou, developed with substantial AI assistance in discovery, proof writing, programming, literature searches and internal review. Claude Fable 5.2 rewrote the papers for this edition. The underlying code and data are unchanged. The checks are internal, and the papers have not been independently peer reviewed.
+This collection brings together 17 research preprints by Steven Hou. The results have been checked internally and have not undergone independent peer review.
 
 ## From experiment to theorem
 
