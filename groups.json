@@ -1,10 +1,67 @@
 {
- "building-nim":["Building Nim","Computer-assisted proof of the odd-stack winning threshold, two symbolic checkers and a direct game solver.",["nim"]],
- "game-of-cycles-and-kayles":["Games on trees and paths","A parity limit for the Game of Cycles on unlabelled trees and a periodicity theorem for Node-Kayles on graphs with a growing path.",["cycles","kayles"]],
- "swedish-dots-and-boxes":["Swedish misère Dots-and-Boxes","Proofs of the period-ten margin and an optimal line of short cuts for the closed one-row game.",["boxes"]],
- "avoidance-games":["Avoidance games","A six-dot first-player win, two families of design games, and uniform avoidance on odd cycles.",["sim","designs","avoid"]],
- "wythoff-games":["Wythoff and subtraction games","Endpoint strategies, fixed-heap gap certificates, conditional return bounds, complementary subtraction and geometric exceptions.",["end","wythoff","wythoff-deadlines","beatty","orbits"]],
- "hex-strategies":["Hex strategies","Path length versus speed, sharp strip thresholds and a playable 6×6 strategy with a matching lower bound.",["hex-speed","hex-strips","hex"]],
- "baccara-banque":["Six-deck baccara banque","Exact three-player Nash and team certificates with card removal and observable first-player signals.",["banque"]],
- "three-row-chomp":["Three-row Chomp","A linear search cutoff for termination and bounds on the periods of surviving rows.",["chomp"]]
+  "building-nim": [
+    "Building Nim",
+    "On an odd number L ≥ 5 of empty stacks, the first player wins exactly when the token supply T is even and T ≥ L + 5. The proof is computer-assisted, with two symbolic checkers and a solver.",
+    [
+      "nim"
+    ]
+  ],
+  "game-of-cycles-and-kayles": [
+    "Games on trees and paths",
+    "The Game of Cycles parity rule fails with probability 1/2 + O(θ^n) on random unlabelled trees. Node-Kayles winning-move counts are eventually affine on residue classes as an attached path grows.",
+    [
+      "cycles",
+      "kayles"
+    ]
+  ],
+  "swedish-dots-and-boxes": [
+    "Swedish misère Dots-and-Boxes",
+    "In the closed one-row game with n ≥ 22 boxes, First draws for even n, loses by one if n ends in 3 or 5 and wins by one if n ends in 1, 7 or 9. An optimal line uses only short cuts.",
+    [
+      "boxes"
+    ]
+  ],
+  "avoidance-games": [
+    "Avoidance games",
+    "On six dots with a particular pair of forbidden shapes the first player wins on move 14. Alice and Bob each win a family of design games. First wins a symmetric game on every odd circle of at least 15 points.",
+    [
+      "sim",
+      "designs",
+      "avoid"
+    ]
+  ],
+  "wythoff-games": [
+    "Wythoff and subtraction games",
+    "End-Wythoff gap exceptions have smaller pile at most 300(L+R+1). Finite windows certify eventual gap order for 3,653 fixed-heap lists. Rare Grundy exceptions follow affine recurrences.",
+    [
+      "end",
+      "wythoff",
+      "wythoff-deadlines",
+      "beatty",
+      "orbits"
+    ]
+  ],
+  "hex-strategies": [
+    "Hex strategies",
+    "Without swap, Blue can force a 5×5 win within seven turns. A path of at most six stones takes eight to guarantee. On 6×6, Blue can commit to fixed pairs by turn three.",
+    [
+      "hex-speed",
+      "hex-strips",
+      "hex"
+    ]
+  ],
+  "baccara-banque": [
+    "Six-deck baccara banque",
+    "At equal stakes with six decks, Banker can guarantee an expected net that rounds to 0.853518003855% of the combined stakes against two cooperating Players. A three-way Nash equilibrium is also verified.",
+    [
+      "banque"
+    ]
+  ],
+  "three-row-chomp": [
+    "Three-row Chomp",
+    "If (q,q,r) is a loss for the player to move, then q ≤ ⌊(5r+4)/3⌋, so a finite search decides whether the losing line with bottom row r stops. The periods of surviving rows are also bounded.",
+    [
+      "chomp"
+    ]
+  ]
 }
